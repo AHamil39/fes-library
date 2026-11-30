@@ -8,6 +8,8 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-y: scroll;
+  /* this prevents the nudge that happens when opening the menu */
 }
 
 body {
@@ -119,6 +121,11 @@ li {
   opacity: 1;
 }
 
+.menu--open {
+  max-height: 100vh;
+  overflow-y: hidden;
+}
+
 .menu__links {
   display: flex;
   flex-direction: column;
@@ -172,7 +179,7 @@ li {
 }
 
 header {
-  height: calc(100vh - 80px) ;
+  min-height: calc(100vh - 80px) ;
 }
 
 .header__container {
@@ -426,4 +433,45 @@ footer {
 .footer__copyright {
   padding: 20px;
   align-items: center;
+}
+/* MEDIA QUERIES */
+
+  
+/* RESPONSIVNESS TABLETS */
+
+  @media(max-width: 768px) {
+    h1 {
+      font-size: 40px;
+    }
+
+    h2 {
+      font-size: 26px;
+    }
+
+    button {
+      font-size: 18px;
+    }
+    .header__description {
+      padding: 0 24px;
+    }
+    .book {
+      width: 50%;
+    }
+  }
+
+/* RESPONSIVENESS PHONES */
+
+@media(max-width: 550px) {
+  .nav__links {
+    display: none;
+  }
+
+  .btn__menu {
+    display: block;
+  }
+
+  .highlight {
+    width: 100%;
+    
+  }
 }
