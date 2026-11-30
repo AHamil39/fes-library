@@ -294,6 +294,7 @@ background: url(assets/wave.svg);
 
 .highlight__wrapper {
   display: flex;
+  flex-wrap: wrap;
 }
 
 .highlight {
@@ -472,6 +473,9 @@ footer {
 
   .highlight {
     width: 100%;
-    
+  }
+
+  .highlight:not(:last-child) {
+    margin-bottom: 24px;
   }
 }
